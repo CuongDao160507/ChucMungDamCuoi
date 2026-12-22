@@ -18,7 +18,7 @@ Trang dùng HTML, CSS và JavaScript thuần. Chạy `python3 -m http.server 800
 
 Sau khi đẩy thay đổi lên `main`, chạy `./deploy-pages.sh` trên máy đã đăng nhập Wrangler với hồ sơ `thiep-vu-quy` có quyền quản lý Pages. Lệnh lấy đúng bản đã đẩy lên GitHub và chỉ tải các tệp của thiệp lên Cloudflare. Bản GitHub Pages riêng vẫn tự cập nhật khi đẩy mã.
 
-Khi đổi tên miền, cập nhật cả địa chỉ chuẩn, thông tin Open Graph trong `index.html` và mã QR.
+Worker cũ chuyển các liên kết đã chia sẻ tới Cloudflare Pages. Khi đổi tên miền, cập nhật địa chỉ trong `worker.mjs` và triển khai lại bằng `npx wrangler deploy`. Cập nhật cả địa chỉ chuẩn, thông tin Open Graph trong `index.html` và mã QR.
 
 ## Hình ảnh và âm thanh
 
