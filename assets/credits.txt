@@ -1,0 +1,10 @@
+Ngày con vu quy
+
+Bản nhạc được soạn riêng cho thiệp. Âm thanh đàn piano sử dụng mẫu
+Salamander Grand Piano của Alexander Holm theo giấy phép CC BY 3.0.
+Các mẫu được cắt, chuyển cao độ, lọc, thêm âm vang và phối thành bản nhạc.
+https://github.com/Tonejs/audio/tree/master/salamander
+https://creativecommons.org/licenses/by/3.0/
+
+Great Vibes, EB Garamond và Be Vietnam Pro được phân phối theo
+SIL Open Font License 1.1. Xem giấy phép từng phông trong thư mục fonts.
