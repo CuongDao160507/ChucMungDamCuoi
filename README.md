@@ -1,6 +1,6 @@
 # Mừng lễ vu quy của Kiều Linh và Anh Trung
 
-[Đọc lời chúc](https://loi-chuc-vu-quy.hen-keo.workers.dev/) · [Tải mã QR](assets/qr-loi-chuc.png) · 28.12.2026
+[Đọc lời chúc](https://loi-chuc-vu-quy.pages.dev/) · [Tải mã QR](assets/qr-loi-chuc.png) · 28.12.2026
 
 Chạm vào phong thư hoặc chọn **Mở lời chúc** để đọc thư và nghe nhạc. Nút nốt nhạc ở góc trên bên phải dùng để bật hoặc tắt nhạc. Chọn **Gấp thiệp** hoặc nhấn Esc để xem lại bìa.
 
@@ -14,9 +14,11 @@ Trang dùng HTML, CSS và JavaScript thuần. Chạy `python3 -m http.server 800
 
 ## Xuất bản
 
-GitHub Pages xuất bản từ thư mục gốc của nhánh `main`. Cloudflare Worker phục vụ thiệp và các tệp tĩnh từ bản Pages đã xuất bản. Người nhận ở nguyên tên miền của thiệp khi mở thư và nghe nhạc.
+Địa chỉ chia sẻ chính là [loi-chuc-vu-quy.pages.dev](https://loi-chuc-vu-quy.pages.dev/). Cloudflare Pages lưu trực tiếp trang, ảnh, nhạc và phông chữ.
 
-Khi sửa nội dung, đẩy thay đổi lên `main` và kiểm tra bản triển khai Pages trong mục Actions. Nếu sửa chính Worker hoặc cấu hình của nó, chạy thêm `npx wrangler deploy` bằng tài khoản Cloudflare quản lý tên miền. Khi đổi tên miền, cập nhật cả địa chỉ chuẩn, thông tin Open Graph trong `index.html` và mã QR.
+Sau khi đẩy thay đổi lên `main`, chạy `./deploy-pages.sh` trên máy đã đăng nhập Wrangler với hồ sơ `thiep-vu-quy` có quyền quản lý Pages. Lệnh lấy đúng bản đã đẩy lên GitHub và chỉ tải các tệp của thiệp lên Cloudflare. Bản GitHub Pages riêng vẫn tự cập nhật khi đẩy mã.
+
+Khi đổi tên miền, cập nhật cả địa chỉ chuẩn, thông tin Open Graph trong `index.html` và mã QR.
 
 ## Hình ảnh và âm thanh
 
