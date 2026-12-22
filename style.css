@@ -189,7 +189,7 @@ main {
   font-size: .74em;
   padding: 0 .07em;
 }
-time, .ending {
+time, .wish-divider {
   display: flex;
   align-items: center;
   gap: .55em;
@@ -200,7 +200,7 @@ time, .ending {
   line-height: 1.4;
 }
 time b { font-size: 1.1em; line-height: 1; color: #bf8c41; }
-time::before, time::after, .ending::before, .ending::after {
+time::before, time::after, .wish-divider::before, .wish-divider::after {
   content: '';
   display: block;
   width: clamp(40px, 7vw, 88px);
@@ -209,7 +209,7 @@ time::before, time::after, .ending::before, .ending::after {
               linear-gradient(45deg, #cb9649, #cb9649) right center/9px 9px no-repeat;
   clip-path: polygon(0 0, calc(100% - 9px) 0, calc(100% - 9px) 45%, calc(100% - 4.5px) 0, 100% 50%, calc(100% - 4.5px) 100%, calc(100% - 9px) 55%, calc(100% - 9px) 100%, 0 100%);
 }
-time::after, .ending::after { transform: scaleX(-1); }
+time::after, .wish-divider::after { transform: scaleX(-1); }
 #cover, #letter { mix-blend-mode: multiply; }
 #open { margin-top: clamp(10px, 1.6svh, 22px); }
 #open:focus-visible { outline: 0; }
@@ -248,20 +248,21 @@ time::after, .ending::after { transform: scaleX(-1); }
 }
 
 /* Nội dung thư */
-#letter { width: min(72vw, 39rem); }
+#letter { width: min(72vw, 43rem); }
 #greeting {
   font-size: clamp(3rem, min(8vw, 8.8svh), 5.3rem);
   margin: .36em 0 .28em;
   outline: none;
 }
 .message {
-  font-size: clamp(1.35rem, 2.8svh, 1.65rem);
+  font-size: clamp(1.3rem, 2.5svh, 1.55rem);
   line-height: 1.53;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 .message p + p { margin-top: .78em; }
-.ending { margin: 1.1em auto .44em; }
+.wish-divider { margin: 1.2em auto; }
 #close {
+  margin-top: 1.1em;
   color: #865622;
   font-size: 1.18rem;
   gap: .42em;
@@ -330,7 +331,8 @@ body:has(#letter:not([hidden])) #hearts {
   #letter { width: min(81vw, 31rem); }
   #greeting { font-size: min(11vw, 3.5rem); margin: .55em 0 .4em; }
   .message { font-size: clamp(1.16rem, 5.35vw, 1.38rem); line-height: 1.48; }
-  .ending { margin-top: .95em; }
+  .wish-divider { margin-block: 1.5em; }
+  body:has(#letter:not([hidden])) .music { position: absolute; }
   body:has(#letter:not([hidden])) .flowers { width: min(48vw, 185px); }
 }
 @media (max-width: 600px) and (min-height: 600px) {
